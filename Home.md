@@ -14,6 +14,11 @@ The extension is published under GNU LGPL v3 open source license
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
+   - [List of custom objects](#objects)
+   - [List of links between custom objects](#links)
+   - [Sample graphical view in Enlighten](#graphical)
+   - [List of quality rules](#rules)
+   - [List of quality rules - per technical criteria](#rulespertc)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#limitations)
 - [Release Notes](#rn)
@@ -83,26 +88,58 @@ As for any analysis, the following checks must be performed in order to ensure c
 # What results can you expect?
 Custom objects will be created in Analysis Service as follow:
 
+<a name="objects"></a>
 ## List of custom objects
-TO BE COMPLETED, from the inspection of UA profiles    
-| ID          | Custom object type    | 
-| ------------|:----------------------|
-| 2112005     | xxx        |
-| 2112006     | xxx        |
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 2067002     |          | IDEAL Program         |
+| 2067010     |          | IDEAL Procedure       |
+| 2067011     |          | IDEAL Panel           |
+| 2067012     |          | IDEAL Report          |
+| 2068010     |          | DATACOM Database      |
+| 2068012     |          | DATACOM Table         |
+| 2068014     |          | DATACOM Field         |
+| 2068015     |          | DATACOM Key           |
+| 2068016     |          | DATACOM Area          |
+| 2068017     |          | DATACOM DataView      |
 
+<a name="links"></a>
+## List of links between custom objects
+| link type       | Caller type     | Callee type     | Comment                                                         | 
+| ----------------|:----------------|:----------------|:----------------------------------------------------------------|
+| calllink        | XQuery Function |  XQuery Function |  (Not yet available)                                           |
+
+<a name="graphical"></a>
 ## Sample graphical view in Enlighten
 
 TOBE
 
-
-<a name="links"></a>
-## Links
-TO BE COMPLETED, from the inspection of UA profiles   
+New quality rules will be visible in CAST Dashboards.
+**none at this time. (As of v1.1.0) ** 
+it requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
 
 <a name="rules"></a>
 ## List of quality rules
-none at this time.   
-it requires a migration of IDs (new ID range > 2 000 000) and PL/SQL to pl/pgSQL of the .sql script  
+| ID          | Quality Rule name                                                                                       | 
+| ------------|:--------------------------------------------------------------------------------------------------------|
+| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                               |
+| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                          |
+| 2106004     | XQuery: XQueryVersionCheck                                                                              |
+
+They are contributing to X different Technical Criteria as follow:
+
+<a name="rulespertc"></a>
+## List of quality rules - per technical criteria
+
+| 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                     |
+| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                |
+
+
+| 61004       | Architecture - OS and Platform Independence                                                   | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2106004     | XQuery: XQueryVersionCheck                                                                    |
 
 <a name="knownIssues"></a>
 # Known issues
