@@ -7,6 +7,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
 - [CAST AIP versions compatibility](#aipcompatibility)
+- [CA Ideal and CA Datacom versions compatibility](#caidealcompatibility)
 - [Supported DBMS servers](#supporteddbms)
 - [Configuration instructions](#configuration)
 - [Operation instructions](#Operation)
@@ -36,16 +37,16 @@ You want links from these programs to the database artifacts.
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
 This extension is compatible with all AIP versions 8.3.x  
-# CA Ideal and CA Datacom versions compatibility
 
+<a name="caidealcompatibility"></a>
+# CA Ideal and CA Datacom versions compatibility
 This extension is compatible with all known versions of CA Ideal and CA Datacom.      
 
-
 <a name="supporteddbms"></a>
-# Supported DBMS servers
+# Supported DBMS servers (for Quality Rules)  
 
-Oracle ASIS.   
-CSS 2, 3 and 4 TOBE.   
+Oracle ASIS (v0.5.0).   
+CSS 2, 3 and 4 : TOBE.   
 
 <a name="configuration"></a>
 # Configuration instructions
@@ -56,13 +57,19 @@ Once registered, this extension is integrated to the normal process of a Univers
 # Operation instructions
 ## Source preparation and analysis configuration instructions
 
-Deliver your source code as instructed in the below table.   
+The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTIF-8 encoding.
+Each program / panel / report should come into a separate source file with the following file extensions:
 
-TOBE
+| Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
+| ------------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
+| CA Ideal Program    | *.PGM             |                     |                                                            |
+| CA Ideal Panel      | *.PNL             |  Optional           |                                                            |
+| CA Ideal Report     | *.RPT             |  Optional           |                                                            |
+| CA Datacom Database | *.DBA             |                     |                                                            |
+| CA Datacom Dataview | *.DVW             |                     |                                                            |
 
 
- 
-Preprocessing using the executable in folder **Tools** is required to get optional results.  
+Preprocessing using the executable xxx in folder **Tools** is required to get optimal results.  
   
 Create manually a single Analysis Unit for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 
