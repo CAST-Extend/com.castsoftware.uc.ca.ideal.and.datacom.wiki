@@ -27,7 +27,7 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This extension adds support for **CA Ideal and CA Datacom** source code.  
-It modelize the main artifacts (programs and XXX) of CA ideal programs, as well as Dataview and XXX of this participating DB.  
+It modelize the main artifacts (programs) of CA Ideal programs, as well as Dataview and Tables of this participating DB (CA Datacom).  
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -57,7 +57,7 @@ Once registered, this extension is integrated to the normal process of a Univers
 # Operation instructions
 ## Source preparation and analysis configuration instructions
 
-The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTIF-8 encoding.
+The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
 Each program / panel / report should come into a separate source file with the following file extensions:
 
 | Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
@@ -114,7 +114,18 @@ Custom objects will be created in Analysis Service as follow:
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| calllink        | XQuery Function |  XQuery Function |  (Not yet available)                                           |
+| callLink        | IDEAL Program   |  IDEAL Program  |                                             |
+| callProgLink    | IDEAL Procedure |  IDEAL Program  |                                             |
+| accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                             |
+| includeLink     | IDEAL Program   |  IDEAL Panel    |                                             |
+| includeLink     | IDEAL Program   |  IDEAL Report   |                                             |
+| useSelectLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |                                             |
+| useInsertLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
+| useUpdateLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
+| referLink       | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
+| monitorLink     | IDEAL Program/IDEAL Procedure  |  DATACOM Key      |     IDEAL Program as caller : TBC           |
+| useSelectLink   | DATACOM DataView               |  DATACOM Table    |                                             |
+| useLink         | DATACOM DataView               |  DATACOM Database |                                             |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
