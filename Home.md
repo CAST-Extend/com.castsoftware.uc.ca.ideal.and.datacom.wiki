@@ -69,7 +69,7 @@ Each program / panel / report should come into a separate source file with the f
 | CA Datacom Dataview | *.DVW             |                     |                                                            |
 
 
-Preprocessing using the executable xxx in folder **Tools** is required to get optimal results.  
+Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is required to get optimal results.  
   
 Create manually a single Analysis Unit for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 
@@ -114,18 +114,18 @@ Custom objects will be created in Analysis Service as follow:
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | IDEAL Program   |  IDEAL Program  |                                             |
-| callProgLink    | IDEAL Procedure |  IDEAL Program  |                                             |
-| accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                             |
-| includeLink     | IDEAL Program   |  IDEAL Panel    |                                             |
-| includeLink     | IDEAL Program   |  IDEAL Report   |                                             |
-| useSelectLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |                                             |
-| useInsertLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
-| useUpdateLink   | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
-| referLink       | IDEAL Program/IDEAL Procedure  |  DATACOM DataView |     IDEAL Program as caller : TBC           |
-| monitorLink     | IDEAL Program/IDEAL Procedure  |  DATACOM Key      |     IDEAL Program as caller : TBC           |
-| useSelectLink   | DATACOM DataView               |  DATACOM Table    |                                             |
-| useLink         | DATACOM DataView               |  DATACOM Database |                                             |
+| callLink        | IDEAL Program   |  IDEAL Program  |                                                                 |
+| callProgLink    | IDEAL Procedure |  IDEAL Program  |                                                                 |
+| accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                                                 |
+| includeLink     | IDEAL Program   |  IDEAL Panel    |                                                                 |
+| includeLink     | IDEAL Program   |  IDEAL Report   |                                                                 |
+| useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  IDEAL Program as caller : TBC                    |
+| useInsertLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
+| useUpdateLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
+| referLink       | IDEAL Procedure  |  DATACOM DataView |                                                              |
+| monitorLink     | IDEAL Procedure  |  DATACOM Key      |                                                              |
+| useSelectLink   | DATACOM DataView |  DATACOM Table    |                                                              |
+| useLink         | DATACOM DataView |  DATACOM Database |                                                              |
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
@@ -133,8 +133,8 @@ Custom objects will be created in Analysis Service as follow:
 TOBE
 
 New quality rules will be visible in CAST Dashboards.
-**none at this time. (As of v1.1.0) ** 
-it requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
+**none at this time. (As of v1.1.0)**   
+It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
 
 <a name="rules"></a>
 ## List of quality rules
