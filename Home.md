@@ -6,6 +6,7 @@ The extension is published under GNU LGPL v3 open source license
 # Table of content
 - [Introduction](#introduction)
 - [In what situation should you install this extension?](#situation)
+   - [Use Cases](#usecases)
 - [CAST AIP versions compatibility](#aipcompatibility)
 - [CA Ideal and CA Datacom versions compatibility](#caidealcompatibility)
 - [Supported DBMS servers](#supporteddbms)
@@ -34,9 +35,22 @@ It modelize the main artifacts (programs) of CA Ideal programs, as well as Datav
 When your Mainframe application use CA Ideal as client language and /or CA Datacom as the participating database.
 You want links from these programs to the database artifacts.  
 
+<a name="usecases"></a>
+## Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)| 
+
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
-This extension is compatible with all AIP versions 8.3.x  
+This extension is compatible with **all AIP versions 8.3.x**  
 
 <a name="caidealcompatibility"></a>
 # CA Ideal and CA Datacom versions compatibility
@@ -45,7 +59,7 @@ This extension is compatible with all known versions of CA Ideal and CA Datacom.
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
 
-Oracle ASIS (v0.5.0).   
+For memory : Oracle (v0.5.0).   
 CSS 2, 3 and 4 : TOBE.   
 
 <a name="configuration"></a>
