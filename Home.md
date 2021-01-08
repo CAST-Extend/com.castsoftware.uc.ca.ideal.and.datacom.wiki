@@ -35,6 +35,12 @@ It modelize the main artifacts (programs) of CA Ideal programs, as well as Datav
 When your Mainframe application use CA Ideal as client language and /or CA Datacom as the participating database.
 You want links from these programs to the database artifacts.  
 
+Source code from IDEAL environment can be extracted using "Source Transport Utility" - IDUTSTRN.
+
+Documentation reference:
+https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf
+
+
 <a name="usecases"></a>
 ## Use cases
 
