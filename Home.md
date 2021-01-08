@@ -55,6 +55,7 @@ Once registered, this extension is integrated to the normal process of a Univers
 
 <a name="operation"></a>
 # Operation instructions
+<a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
 The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
@@ -73,12 +74,14 @@ Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is req
   
 Create manually a single Analysis Unit for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 
+<a name="analysis"></a>
 ## Analysis processing
 
 Analysis will be conducted as follow:       
 * The UA engine will run on the selected source code, and save CA Ideal and CA Datacom objects in the Analysis Service.  
   * This task produces a log file, important to check.             
 
+<a name="checks"></a>
 ## Checks to be performed upon analysis
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
