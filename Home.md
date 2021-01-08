@@ -39,7 +39,7 @@ You want links from these programs to the database artifacts.
 ## Use cases
 
 This extension provides the following support:
-* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten is supported, as far as links accuracy permits. Imaging is supported.
 * **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
 * **Sizing**: a green tick indicates that the quality model can measure technical sizes
 * **Quality**: a green tick indicates that a minimum set of Quality Rules exists
@@ -136,6 +136,7 @@ Custom objects will be created in Analysis Service as follow:
 | accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                                                 |
 | includeLink     | IDEAL Program   |  IDEAL Panel    |                                                                 |
 | includeLink     | IDEAL Program   |  IDEAL Report   |                                                                 |
+| accessWriteLink | IDEAL Program   |  IDEAL Report   |                                                                 |
 | useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  IDEAL Program as caller : TBC                    |
 | useInsertLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
 | useUpdateLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
