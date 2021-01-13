@@ -161,27 +161,52 @@ New quality rules will be visible in CAST Dashboards.
 It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
 
 <a name="rules"></a>
-## List of quality rules
+## List of quality rules (not part of current extension. info for future version)
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
-| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                               |
-| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                          |
-| 2106004     | XQuery: XQueryVersionCheck                                                                              |
+| 2500000     | IDEAL: Avoid undocumented Procedures                                                                    |
+| 2500002     | IDEAL: Avoid large Procedures                                                                           |
+| 2500004     | IDEAL: Avoid large Programs - too many Procedures                                                       |
+| 2500006     | IDEAL: Every Program must have an ERROR procedure                                                       |
+| 2500008     | DATACOM: Split databases with more than X Tables                                                        |
+| 2500010     | DATACOM: Avoid DataViews with High Fan-In                                                               |
+| 2500012     | IDEAL: Avoid Programs with High Fan-Out                                                                 |
+| 2500014     | DATACOM: Avoid 4k blocking factor for areas                                                             |
+| 2500016     | IDEAL: Avoid ORDERED BY unsupported by Index                                                            |
+| 2500018     | DATACOM: Avoid tables with more than 8 indexes                                                          |
+| 2500026     | IDEAL: Avoid using SELECT EVERY                                                                         |
+| 2500028     | IDEAL: Avoid using WHEN ANY or WHEN ALL                                                                 |
+| 2500030     | IDEAL: Avoid using ASSIGN DATAVIEW or ASSIGN DBID                                                       |
+| 2500032     | IDEAL: Avoid using DO ERROR                                                                             |
+| 2500034     | IDEAL: Release used Programs                                                                            |
 
-They are contributing to X different Technical Criteria as follow:
+They are contributing to 8 different Technical Criteria as follow:
 
 <a name="rulespertc"></a>
 ## List of quality rules - per technical criteria
 
-| 61009       | Complexity - Algorithmic and Control Structure Complexity                                     | 
+| 61013       | Architecture - Object-level Dependencies                                                      | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2106000     | XQuery: StrongTypingInModuleVariableCheck                                                     |
-| 2106002     | XQuery: StrongTypingInFunctionDeclarationCheck                                                |
+| 2500010     | DATACOM: Avoid DataViews with High Fan-In                                                     |
+| 2500012     | IDEAL: Avoid Programs with High Fan-Out                                                       |
 
 
-| 61004       | Architecture - OS and Platform Independence                                                   | 
+| 61014       | Programming Practices - Error and Exception Handling                                          | 
 | ------------|:----------------------------------------------------------------------------------------------|
-| 2106004     | XQuery: XQueryVersionCheck                                                                    |
+| 2500026     | IDEAL: Avoid using SELECT EVERY                                                               |
+| 2500028     | IDEAL: Avoid using WHEN ANY or WHEN ALL                                                       |
+| 2500030     | IDEAL: Avoid using ASSIGN DATAVIEW or ASSIGN DBID                                             |
+| 2500032     | IDEAL: Avoid using DO ERROR                                                                   |
+
+| 61018       | Efficiency - Memory, Network and Disk Space Management                                        | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500008     | DATACOM: Split databases with more than X Tables                                              |
+| 2500014     | DATACOM: Avoid 4k blocking factor for areas                                                   |
+| 2500034     | IDEAL: Release used Programs                                                                  |
+
+To be continued for all remaining QRs   
+
+
 
 <a name="knownIssues"></a>
 # Known issues
