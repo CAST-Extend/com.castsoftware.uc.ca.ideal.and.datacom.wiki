@@ -142,7 +142,7 @@ Custom objects will be created in Analysis Service as follow:
 | accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                                                 |
 | includeLink     | IDEAL Program   |  IDEAL Panel    |                                                                 |
 | includeLink     | IDEAL Program   |  IDEAL Report   |                                                                 |
-| accessWriteLink | IDEAL Program   |  IDEAL Report   |                                                                 |
+| accessWriteLink | IDEAL Procedure |  IDEAL Report   |                                                                 |
 | useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  IDEAL Program as caller : TBC                    |
 | useInsertLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
 | useUpdateLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
