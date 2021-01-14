@@ -28,7 +28,7 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This extension adds support for **CA Ideal and CA Datacom** source code.  
-It modelize the main artifacts (programs) of CA Ideal programs, as well as Dataview and Tables of this participating DB (CA Datacom).  
+It modelize the main artifacts (programs and procedures) of CA Ideal programs, as well as Dataview and Tables of this participating DB (CA Datacom).  
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -60,7 +60,10 @@ This extension is compatible with **all AIP versions 8.3.x**
 
 <a name="caidealcompatibility"></a>
 # CA Ideal and CA Datacom versions compatibility
-This extension is compatible with all known versions of CA Ideal and CA Datacom.      
+This extension is compatible with all known versions of CA Ideal and CA Datacom.  
+Following versions have been encountered so far:   
+CA Ideal™ for CA Datacom® 15.1   , noted `STATUS PROD IDEAL 151` in source code.   
+    
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
