@@ -18,6 +18,7 @@ The extension is published under GNU LGPL v3 open source license
 - [What results can you expect?](#expect)
    - [List of custom objects](#objects)
    - [List of links between custom objects](#links)
+   - [CA Ideal and CA Datacom metamodels diagram](#diagram)
    - [Sample graphical view in Enlighten](#graphical)
    - [List of quality rules](#rules)
    - [List of quality rules - per technical criteria](#rulespertc)
@@ -86,23 +87,26 @@ Each program / panel / report should come into a separate source file with the f
 
 | Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
-| CA Ideal Program    | *.PGM             |                     |                                                            |
-| CA Ideal Panel      | *.PNL             |  Optional           |                                                            |
-| CA Ideal Report     | *.RPT             |  Optional           |                                                            |
-| CA Datacom Database | *.DBA             |                     |                                                            |
-| CA Datacom Dataview | *.DVW             |                     |                                                            |
+| CA Ideal Program    | *.PGM             |                     | See below sample screen-shot                               |
+| CA Ideal Panel      | *.PNL             |  Optional           | See below sample screen-shot                               |
+| CA Ideal Report     | *.RPT             |  Optional           | See below sample screen-shot                               |
+| CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
+| CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
 
 ### Sample CA Ideal Program
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PGM.png)
 
 ### Sample CA Ideal Panel
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PNL.png)
 
 ### Sample CA Ideal Report
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20RPT.png)
 
 ### Sample CA Datacom Database
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DBA.png)
 
 ### Sample CA Datacom Dataview
-
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DVW.png)
 
 Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is required to get optimal results.  
   
@@ -122,6 +126,12 @@ As for any analysis, the following checks must be performed in order to ensure c
 * Check the logs described above:
   * Error should be fixed.
   * Warning messages should be explained or fixed                
+
+  * Sample error-free UA job log:    
+`Extract of file My_Universal_Analysis-20210113-010838.castlog` in folder `Run_Analysis_only_2021`:  
+
+Add log screen-shot
+
 
 * Check Analysis Unit content
   * Check at least that the AU content has a reasonable number of CA Ideal and CA Datacom objects.   
@@ -164,6 +174,10 @@ Custom objects will be created in Analysis Service as follow:
 | monitorLink     | IDEAL Procedure  |  DATACOM Key      |                                                              |
 | useSelectLink   | DATACOM DataView |  DATACOM Table    |                                                              |
 | useLink         | DATACOM DataView |  DATACOM Database |                                                              |
+
+<a name="diagram"></a>
+## CA Ideal and CA Datacom metamodels diagram
+![MM Diagram](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/CA%20Ideal%20-%20CA%20Datacom%20MetaModel%20Overview.png)
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
