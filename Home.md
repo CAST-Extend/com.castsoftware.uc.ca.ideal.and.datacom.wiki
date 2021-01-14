@@ -93,20 +93,20 @@ Each program / panel / report should come into a separate source file with the f
 | CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
 | CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
 
-### Sample CA Ideal Program source file
+### CA Ideal Program sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PGM.png)
 
-### Sample CA Ideal Panel source file
+### CA Ideal Panel sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PNL.png)
 
-### Sample CA Ideal Report source file
+### CA Ideal Report sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20RPT.png)
 
-### Sample CA Datacom Database source file
-![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DBA.png)
-
-### Sample CA Datacom Dataview source file
+### CA Datacom Database sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DVW.png)
+
+### CA Datacom Dataview sample source file
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DBA.png)
 
 Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is required to get optimal results.  
   
@@ -131,8 +131,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
   * Sample error-free UA job log:    
 `Extract of file My_Universal_Analysis-20210113-010838.castlog` in folder `Run_Analysis_only_2021`:  
-
-TODO: Add log screen-shot
+![log](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20UA%20log%20OK.png)
 
 
 * Check Analysis Unit content
@@ -194,7 +193,7 @@ New quality rules will be visible in CAST Dashboards.
 **none at this time. (As of v1.1.0)**   
 TODO: It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
 
-| ID          | Quality Rule name                                                                                       | 
+| ID          | Quality Rule name or Distribution name                                                                  | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
 | 2500000     | IDEAL: Avoid undocumented Procedures                                                                    |
 | 2500002     | IDEAL: Avoid large Procedures                                                                           |
