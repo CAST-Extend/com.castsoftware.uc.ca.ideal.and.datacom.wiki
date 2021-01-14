@@ -174,6 +174,7 @@ It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQ
 | 2500014     | DATACOM: Avoid 4k blocking factor for areas                                                             |
 | 2500016     | IDEAL: Avoid ORDERED BY unsupported by Index                                                            |
 | 2500018     | DATACOM: Avoid tables with more than 8 indexes                                                          |
+| 2500020     | DATACOM: Index Density Distribution                                                                     |
 | 2500026     | IDEAL: Avoid using SELECT EVERY                                                                         |
 | 2500028     | IDEAL: Avoid using WHEN ANY or WHEN ALL                                                                 |
 | 2500030     | IDEAL: Avoid using ASSIGN DATAVIEW or ASSIGN DBID                                                       |
@@ -183,7 +184,7 @@ It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQ
 They are contributing to 8 different Technical Criteria as follow:
 
 <a name="rulespertc"></a>
-## List of quality rules - per technical criteria
+## List of quality rules and distributions - per technical criteria
 
 | 61013       | Architecture - Object-level Dependencies                                                      | 
 | ------------|:----------------------------------------------------------------------------------------------|
@@ -198,14 +199,41 @@ They are contributing to 8 different Technical Criteria as follow:
 | 2500030     | IDEAL: Avoid using ASSIGN DATAVIEW or ASSIGN DBID                                             |
 | 2500032     | IDEAL: Avoid using DO ERROR                                                                   |
 
+
 | 61018       | Efficiency - Memory, Network and Disk Space Management                                        | 
 | ------------|:----------------------------------------------------------------------------------------------|
 | 2500008     | DATACOM: Split databases with more than X Tables                                              |
 | 2500014     | DATACOM: Avoid 4k blocking factor for areas                                                   |
 | 2500034     | IDEAL: Release used Programs                                                                  |
 
-To be continued for all remaining QRs   
 
+| 61019       | Efficiency - SQL and Data Handling Performance                                                | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500016     | IDEAL: Avoid ORDERED BY unsupported by Index                                                  |
+| 2500018     | DATACOM: Avoid tables with more than 8 indexes                                                |
+| 2500020     | DATACOM: Index Density Distribution                                                           |
+
+
+| 61022       | Volume - Number of Components                                                                 | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500004     | IDEAL: Avoid large Programs - too many Procedures                                             |
+
+
+| 61023       | Volume - Number of LOC                                                                        | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500002     | IDEAL: Avoid undocumented Procedures                                                          |
+
+
+| 61028       | Documentation - Volume of Comments                                                            | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500000     | IDEAL: Avoid undocumented Procedures                                                          |
+
+
+| 66069       | Programming Practices - Unexpected Behavior                                                   | 
+| ------------|:----------------------------------------------------------------------------------------------|
+| 2500006     | IDEAL: Every Program must have an ERROR procedure                                             |
+
+ 
 
 
 <a name="knownIssues"></a>
