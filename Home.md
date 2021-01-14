@@ -93,24 +93,26 @@ Each program / panel / report should come into a separate source file with the f
 | CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
 | CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
 
-### Sample CA Ideal Program
+### Sample CA Ideal Program source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PGM.png)
 
-### Sample CA Ideal Panel
+### Sample CA Ideal Panel source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PNL.png)
 
-### Sample CA Ideal Report
+### Sample CA Ideal Report source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20RPT.png)
 
-### Sample CA Datacom Database
+### Sample CA Datacom Database source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DBA.png)
 
-### Sample CA Datacom Dataview
+### Sample CA Datacom Dataview source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DVW.png)
 
 Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is required to get optimal results.  
   
-Create manually a single Analysis Unit for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
+Create manually a **single Analysis Unit** for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
+CAST-MS screen-shot:   
+![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Create%20UA%20AU%20with%202%20languages.png)
 
 <a name="analysis"></a>
 ## Analysis processing
@@ -130,7 +132,7 @@ As for any analysis, the following checks must be performed in order to ensure c
   * Sample error-free UA job log:    
 `Extract of file My_Universal_Analysis-20210113-010838.castlog` in folder `Run_Analysis_only_2021`:  
 
-Add log screen-shot
+TODO: Add log screen-shot
 
 
 * Check Analysis Unit content
@@ -181,15 +183,17 @@ Custom objects will be created in Analysis Service as follow:
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
+![3 programs](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program.png)
 
-TOBE
-
-New quality rules will be visible in CAST Dashboards.
-**none at this time. (As of v1.1.0)**   
-It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
+![Same with escalated links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program%20escalated.png) 
 
 <a name="rules"></a>
 ## List of quality rules (not part of current extension. info for future version)
+
+New quality rules will be visible in CAST Dashboards.
+**none at this time. (As of v1.1.0)**   
+TODO: It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
+
 | ID          | Quality Rule name                                                                                       | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
 | 2500000     | IDEAL: Avoid undocumented Procedures                                                                    |
