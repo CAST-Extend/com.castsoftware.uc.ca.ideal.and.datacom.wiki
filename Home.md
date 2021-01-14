@@ -93,6 +93,7 @@ Each program / panel / report should come into a separate source file with the f
 | CA Datacom Dataview | *.DVW             |                     |                                                            |
 
 ### Sample CA Ideal Program
+![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PGM.png)
 
 ### Sample CA Ideal Panel
 
