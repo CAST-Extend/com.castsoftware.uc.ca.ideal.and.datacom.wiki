@@ -35,11 +35,9 @@ It modelize the main artifacts (programs and procedures) of CA Ideal programs, a
 # In what situation should you install this extension?
 When your Mainframe application use CA Ideal as client language and /or CA Datacom as the participating database.
 You want links from these programs to the database artifacts.  
+This extension should be chosen when the source code is compliant wit the samples exhibited hereafter in the different screen-shots `CA Ideal XXXX sample source file`.   
 
-Source code from IDEAL environment can be extracted using "Source Transport Utility" - IDUTSTRN.
-
-Documentation reference:
-https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf
+If this is not the case (in case of missing tags ->PROGRAM MY-PROG , ->END-PROGRAM), you may have to revert to alternate extension, [CA Ideal extension](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.caideal&version=latest), documented at: [CA-Ideal-Extension-Description](https://github.com/CAST-Extend/CA-Ideal-Extension-Description-Page/wiki)
 
 
 <a name="usecases"></a>
@@ -81,6 +79,10 @@ Once registered, this extension is integrated to the normal process of a Univers
 # Operation instructions
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
+
+Source code from IDEAL environment can be extracted using "Source Transport Utility" - IDUTSTRN.   
+Documentation reference:
+https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf
 
 The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
 Each program / panel / report should come into a separate source file with the following file extensions:
@@ -127,7 +129,11 @@ Analysis will be conducted as follow:
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described above:
   * Error should be fixed.
-  * Warning messages should be explained or fixed                
+  * Warning messages should be explained or fixed         
+  * Sample potential Warning messages:   
+  `Duplicate object of type 'DATACOM_key' has been detected : 'KEY'`  --> not an issue, the object name is incremented internally. Warning can be ignored.   
+   `Unable to find the object end for type 'DATACOM_table' NAME: My-TABLE`   --> this is a problem, the DATACOM_table My-TABLE won't be saved in KB.     
+       Action : fix the detection.   
 
   * Sample error-free UA job log:    
 `Extract of file My_Universal_Analysis-20210113-010838.castlog` in folder `Run_Analysis_only_2021`:  
@@ -135,7 +141,10 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 
 * Check Analysis Unit content
-  * Check at least that the AU content has a reasonable number of CA Ideal and CA Datacom objects.   
+  * Check at least that the **AU content** has a reasonable number of CA Ideal and CA Datacom objects, in line with the source code delivered.    
+![AU content](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/AU%20content.png) 
+
+
 - Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
 - Adapt the LanguagePattern.xml's regexp if needed.
 
@@ -191,7 +200,7 @@ Custom objects will be created in Analysis Service as follow:
 
 New quality rules will be visible in CAST Dashboards.
 **none at this time. (As of v1.1.0)**   
-TODO: It requires a migration of IDs (new ID range > 2 000 000) and porting from PL/SQL to pl/pgSQL of the .sql script  
+TODO: It requires porting the .sql script from PL/SQL to pl/pgSQL.    
 
 | ID          | Quality Rule name or Distribution name                                                                  | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
