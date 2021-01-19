@@ -35,7 +35,7 @@ It modelize the main artifacts (programs and procedures) of CA Ideal programs, a
 # In what situation should you install this extension?
 When your Mainframe application use CA Ideal as client language and /or CA Datacom as the participating database.
 You want links from these programs to the database artifacts.  
-This extension should be chosen when the source code is compliant wit the samples exhibited hereafter in the different screen-shots `CA Ideal XXXX sample source file`.   
+This extension should be chosen when the source code is compliant with the samples exhibited hereafter in the different screen-shots `CA Ideal XXXX sample source file`.   
 
 If this is not the case (in case of missing tags ->PROGRAM MY-PROG , ->END-PROGRAM), you may have to revert to alternate extension, [CA Ideal extension](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.caideal&version=latest), documented at: [CA-Ideal-Extension-Description](https://github.com/CAST-Extend/CA-Ideal-Extension-Description-Page/wiki)
 
@@ -169,21 +169,23 @@ Custom objects will be created in Analysis Service as follow:
 
 <a name="links"></a>
 ## List of links between custom objects
-| link type       | Caller type     | Callee type     | Comment                                                         | 
+| link type       | Caller type     | Callee type     | Detection pattern (as of v1.1.0)                                | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | IDEAL Program   |  IDEAL Program  |                                                                 |
-| callProgLink    | IDEAL Procedure |  IDEAL Program  |                                                                 |
-| accessExecLink  | IDEAL Procedure |  IDEAL Procedure|                                                                 |
-| includeLink     | IDEAL Program   |  IDEAL Panel    |                                                                 |
-| includeLink     | IDEAL Program   |  IDEAL Report   |                                                                 |
-| accessWriteLink | IDEAL Procedure |  IDEAL Report   |                                                                 |
-| useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  IDEAL Program as caller : TBC                    |
-| useInsertLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
-| useUpdateLink   | IDEAL Procedure  |  DATACOM DataView |                                                              |
-| referLink       | IDEAL Procedure  |  DATACOM DataView |                                                              |
-| monitorLink     | IDEAL Procedure  |  DATACOM Key      |                                                              |
-| useSelectLink   | DATACOM DataView |  DATACOM Table    |                                                              |
-| useLink         | DATACOM DataView |  DATACOM Database |                                                              |
+| callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram                                           |
+| callProgLink    | IDEAL Procedure |  IDEAL Program  | CALL aProgram                                                   |
+| accessExecLink  | IDEAL Procedure |  IDEAL Procedure| DO aProcedure                                                   |
+| includeLink     | IDEAL Program   |  IDEAL Panel    | USES-PANEL aPanel                                               |
+| includeLink     | IDEAL Program   |  IDEAL Report   | USES-REPORT aReport                                             |
+| accessWriteLink | IDEAL Procedure |  IDEAL Report   | PRODUCE aReport                                                 |
+| useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  CAST_READ_ACCESS*                                |
+| useInsertLink   | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+NEW[ \t] aDataView                                  |
+| useUpdateLink   | IDEAL Procedure  |  DATACOM DataView | CAST_WRITE_ACCESS*                                           |
+| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView  | FOR[ \t]+(THE)*[ \t]*(FIRST|EACH) |
+| monitorLink     | IDEAL Procedure  |  DATACOM Key      | CAST_USE_INDEX*                                              |
+| useSelectLink   | DATACOM DataView |  DATACOM Table    | -BTG ELEMENT, aTable                                         |
+| useLink         | DATACOM DataView |  DATACOM Database | WIP, not yet implemented                                     |
+
+CAST_XYZ* : these are the tags inserted by CAST preprocessor (exe in Tools folder)   
 
 <a name="diagram"></a>
 ## CA Ideal and CA Datacom metamodels diagram
