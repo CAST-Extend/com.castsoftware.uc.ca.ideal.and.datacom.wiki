@@ -180,7 +180,7 @@ Custom objects will be created in Analysis Service as follow:
 | useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  CAST_READ_ACCESS*                                |
 | useInsertLink   | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+NEW[ \t] aDataView                                  |
 | useUpdateLink   | IDEAL Procedure  |  DATACOM DataView | CAST_WRITE_ACCESS*                                           |
-| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView  | FOR[ \t]+(THE)*[ \t]*(FIRST|EACH) |
+| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView or FOR[ \t]+(THE)*[ \t]*(FIRST|EACH) |
 | monitorLink     | IDEAL Procedure  |  DATACOM Key      | CAST_USE_INDEX*                                              |
 | useSelectLink   | DATACOM DataView |  DATACOM Table    | -BTG ELEMENT, aTable                                         |
 | useLink         | DATACOM DataView |  DATACOM Database | WIP, not yet implemented                                     |
