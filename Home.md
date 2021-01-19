@@ -164,7 +164,7 @@ Custom objects will be created in Analysis Service as follow:
 | 2068012     |          | DATACOM Table         |
 | 2068014     |          | DATACOM Field         |
 | 2068015     |          | DATACOM Key           |
-| 2068016     | <img src="(https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_area.ICO" alt="Area" width="32" height="32">  | DATACOM Area          |
+| 2068016     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_area.ICO" alt="Area" width="32" height="32">  | DATACOM Area          |
 | 2068017     |          | DATACOM DataView      |
 
 <a name="links"></a>
