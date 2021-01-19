@@ -156,16 +156,16 @@ Custom objects will be created in Analysis Service as follow:
 ## List of custom objects
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2067002     |          | IDEAL Program         |
-| 2067010     |          | IDEAL Procedure       |
-| 2067011     |          | IDEAL Panel           |
-| 2067012     |          | IDEAL Report          |
-| 2068010     |          | DATACOM Database      |
-| 2068012     |          | DATACOM Table         |
-| 2068014     |          | DATACOM Field         |
-| 2068015     |          | DATACOM Key           |
+| 2067002     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_program.ICO" alt="Program" width="32" height="32">   | IDEAL Program         |
+| 2067010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_procedure.ICO" alt="Procedure" width="32" height="32"> | IDEAL Procedure       |
+| 2067011     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_panel.ICO" alt="Panel" width="32" height="32">  | IDEAL Panel           |
+| 2067012     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_report.ICO" alt="Report" width="32" height="32">  | IDEAL Report          |
+| 2068010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_database.ICO" alt="Database" width="32" height="32">   | DATACOM Database      |
+| 2068012     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_table.ICO" alt="Table" width="32" height="32">  | DATACOM Table         |
+| 2068014     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_field.ICO" alt="Field" width="32" height="32">  | DATACOM Field         |
+| 2068015     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_key.ICO" alt="Key" width="32" height="32">  | DATACOM Key           |
 | 2068016     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_area.ICO" alt="Area" width="32" height="32">  | DATACOM Area          |
-| 2068017     |          | DATACOM DataView      |
+| 2068017     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_dataview.ICO" alt="Dataview" width="32" height="32">   | DATACOM DataView      |
 
 <a name="links"></a>
 ## List of links between custom objects
