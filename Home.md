@@ -160,7 +160,7 @@ Custom objects will be created in Analysis Service as follow:
 | 2067010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_procedure.ICO" alt="Procedure" width="32" height="32"> | IDEAL Procedure       |
 | 2067011     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_panel.ICO" alt="Panel" width="32" height="32">  | IDEAL Panel           |
 | 2067012     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/ideal_report.ICO" alt="Report" width="32" height="32">  | IDEAL Report          |
-| 2068010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_database.ICO" alt="Database" width="32" height="32">   | DATACOM Database      |
+| 2068010     |  <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_database.ico" alt="Database" width="32" height="32">   | DATACOM Database      |
 | 2068012     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_table.ICO" alt="Table" width="32" height="32">  | DATACOM Table         |
 | 2068014     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_field.ICO" alt="Field" width="32" height="32">  | DATACOM Field         |
 | 2068015     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_key.ICO" alt="Key" width="32" height="32">  | DATACOM Key           |
