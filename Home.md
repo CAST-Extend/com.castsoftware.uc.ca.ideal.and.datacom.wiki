@@ -59,15 +59,17 @@ This extension is compatible with **all AIP versions 8.3.x**
 
 <a name="caidealcompatibility"></a>
 # CA Ideal and CA Datacom versions compatibility
-This extension is compatible with all known versions of CA Ideal and CA Datacom.  
+This extension is compatible with all recent versions of CA Ideal and CA Datacom.  
 Following versions have been encountered so far:   
-CA Ideal™ for CA Datacom® 15.1   , noted `STATUS PROD IDEAL 151` in source code.   
-    
+CA Ideal™ for CA Datacom® 15.1   , noted `STATUS PROD IDEAL 151` in source code.  
+ 
+For older Ideal version compatibility, known as ADR Ideal, you should revert to alternate extension, [CA Ideal](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.caideal&version=latest).    
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
 
-For memory : Oracle (v0.5.0).   
+For memory : 
+Oracle (SQL procedures in v0.5.0).   
 CSS 2, 3 and 4 : TOBE.   
 
 <a name="configuration"></a>
@@ -85,7 +87,7 @@ Documentation reference:
 https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf
 
 The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
-Each program / panel / report should come into a separate source file with the following file extensions:
+Each program / panel / report should come into a separate source files* with the following file extensions:
 
 | Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
@@ -94,6 +96,9 @@ Each program / panel / report should come into a separate source file with the f
 | CA Ideal Report     | *.RPT             |  Optional           | See below sample screen-shot                               |
 | CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
 | CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
+
+separate source files* : In case of PDS dump (all members in same file), then use the pre-processor in Tools folder. It will split the members in individual files.   
+Database and Dataviews can be analyzer from a single file, respectively.   
 
 ### CA Ideal Program sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20PGM.png)
