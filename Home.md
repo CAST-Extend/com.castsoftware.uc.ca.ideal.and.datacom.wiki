@@ -82,9 +82,13 @@ Once registered, this extension is integrated to the normal process of a Univers
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Source code from IDEAL environment can be extracted using "Source Transport Utility" - IDUTSTRN.   
+Source code from IDEAL environment can be extracted using `"Source Transport Utility" - IDUTSTRN`.   
 Documentation reference:
-https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf
+https://ftpdocs.broadcom.com/cadocs/0/CA%20Ideal%2014%200-ENU/Bookshelf_Files/PDF/ID1402_Working_in_the_Environment_ENU.pdf    
+
+Source code from Datacom/DB should be extracted from Datadictionnary using `Batch Transaction Generator (DDBTGLM) utility`.   
+Databases with Non-SQL Accessible Tables: To transport definitions, use the Datadictionary Batch Transaction Generator (DDBTGLM). Execute this utility to extract a database definition from the development Datadictionary and create input transactions to populate the production Datadictionary. (See the CA Datacom Datadictionary Batch Reference Guide for information on the utility).
+
 
 The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
 Each program / panel / report should come into a separate source files* with the following file extensions:
