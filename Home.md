@@ -303,4 +303,9 @@ Second internal version in 2018
 Packaging and documentation   
 First published version  
 
+## Version 1.2.0
+Further documentation   
+Support for Calls from COBOL to CA Ideal programs (through end_application extension)  
+ID range realigned on prepackaged range     
+Minimal test    - expect new releases shortly    
 
