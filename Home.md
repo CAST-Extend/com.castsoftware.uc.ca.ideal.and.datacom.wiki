@@ -294,7 +294,9 @@ They are contributing to 8 different Technical Criteria as follow:
 None
 
 <a name="limitations"></a>
-Preprocessor is not wrapped in the launch.bat mechanism : a manual preprocessing must be performed   
+1. Preprocessor is not wrapped in the launch.bat mechanism : a manual preprocessing must be performed   
+1. When same program for 2 systems is present in same source file, both are analyzed, resulting in 2 distinct IDEAL Program objects.   
+1. Dataview source file requires preprocessing.   
 
 <a name="rn"></a>
 # Release Notes
@@ -315,3 +317,6 @@ Support for Calls from COBOL to CA Ideal programs (through end_application exten
 ID range realigned on prepackaged range     
 Minimal test    - expect new releases shortly    
 
+## Version 1.2.1 (future)
+Further documentation   
+Support for Calls from CA Ideal programs to COBOL Program (through end_application extension)    
