@@ -206,6 +206,8 @@ CAST_XYZ* : these are the tags inserted by CAST preprocessor (exe in Tools folde
 
 ![Same with escalated links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program%20escalated.png) 
 
+![JCL_to_IDEAL](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/JCL_to_IDEAL.png)
+
 <a name="rules"></a>
 ## List of quality rules (not part of current extension. info for future version)
 
