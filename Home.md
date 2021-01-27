@@ -180,7 +180,7 @@ Custom objects will be created in Analysis Service as follow:
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Detection pattern (as of v1.1.0)                                | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram                                           |
+| callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram     (link removed since v1.2.1)           |
 | callProgLink    | IDEAL Procedure |  IDEAL Program  | CALL aProgram                                                   |
 | accessExecLink  | IDEAL Procedure |  IDEAL Procedure| DO aProcedure                                                   |
 | includeLink     | IDEAL Program   |  IDEAL Panel    | USES-PANEL aPanel                                               |
@@ -189,12 +189,13 @@ Custom objects will be created in Analysis Service as follow:
 | useSelectLink   | IDEAL Program/IDEAL Procedure| DATACOM DataView |  CAST_READ_ACCESS*                                |
 | useInsertLink   | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+NEW[ \t] aDataView                                  |
 | useUpdateLink   | IDEAL Procedure  |  DATACOM DataView | CAST_WRITE_ACCESS*                                           |
-| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView or FOR[ \t]+(THE)*[ \t]*(FIRST|EACH) |
+| referLink       | IDEAL Procedure  |  DATACOM DataView | USES-DATAVIEW aDataView (link removed since v1.2.1)          |
+| referLink (TO BE changed)       | IDEAL Procedure  |  DATACOM DataView | FOR[ \t]+(THE)*[ \t]*(FIRST|EACH)            |
 | monitorLink     | IDEAL Procedure  |  DATACOM Key      | CAST_USE_INDEX*                                              |
 | useSelectLink   | DATACOM DataView |  DATACOM Table    | -BTG ELEMENT, aTable                                         |
 | useLink         | DATACOM DataView |  DATACOM Database | WIP, not yet implemented                                     |
 
-CAST_XYZ* : these are the tags inserted by CAST preprocessor (exe in Tools folder)   
+CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` in Tools folder)   
 
 <a name="diagram"></a>
 ## CA Ideal and CA Datacom metamodels diagram
