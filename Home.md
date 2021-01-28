@@ -181,6 +181,7 @@ Custom objects will be created in Analysis Service as follow:
 | link type       | Caller type     | Callee type     | Detection pattern (as of v1.1.0)                                | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram     (link removed since v1.2.1)           |
+| callGotoLink    | IDEAL Program   |  1st IDEAL Procedure| 1st Procedure defined in the Ideal Program                  |
 | callProgLink    | IDEAL Procedure |  IDEAL Program  | CALL aProgram                                                   |
 | accessExecLink  | IDEAL Procedure |  IDEAL Procedure| DO aProcedure                                                   |
 | includeLink     | IDEAL Program   |  IDEAL Panel    | USES-PANEL aPanel                                               |
@@ -208,6 +209,9 @@ CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` i
 ![Same with escalated links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/GV%20-%20call%20to%20program%20escalated.png) 
 
 ![JCL_to_IDEAL](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/JCL_to_IDEAL.png)
+
+
+![Ideal_Program_Main_Procedure](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_Program_To_Ideal_MainProcedure.png)
 
 <a name="rules"></a>
 ## List of quality rules (not part of current extension. info for future version)
