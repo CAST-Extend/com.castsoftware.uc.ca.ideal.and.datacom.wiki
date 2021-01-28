@@ -175,6 +175,7 @@ Custom objects will be created in Analysis Service as follow:
 | 2068015     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_key.ICO" alt="Key" width="32" height="32">  | DATACOM Key           |
 | 2068016     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_area.ICO" alt="Area" width="32" height="32">  | DATACOM Area          |
 | 2068017     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_dataview.ICO" alt="Dataview" width="32" height="32">   | DATACOM DataView      |
+| 2068018     | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/DATACOM_UnknownDataview.ico" alt="Dataview" width="32" height="32">   | DATACOM_UnknownDataview      |
 
 <a name="links"></a>
 ## List of links between custom objects
