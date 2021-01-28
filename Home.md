@@ -321,8 +321,14 @@ First published version
 Further documentation   
 Support for Calls from COBOL to CA Ideal programs (through end_application extension)  
 ID range realigned on prepackaged range     
-Minimal test    - expect new releases shortly    
+Minimal test  - expect new releases shortly    
 
-## Version 1.2.1 (future)
+## Version 1.2.3   
 Further documentation   
-Support for Calls from CA Ideal programs to COBOL Program (through end_application extension)    
+Link refinement    
+Support for Calls from CA Ideal programs to COBOL Program and Assembler (through end_application extension)    
+Change in Datacom ID range, back to prepackaged   
+
+
+
+## Version 1.3.0 (future)
