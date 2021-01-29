@@ -301,6 +301,7 @@ None
 
 <a name="limitations"></a>
 1. Preprocessor is not wrapped in the launch.bat mechanism : a manual preprocessing must be performed   
+1. Preprocessor does not support trailing characters (for instance, sequence numbers in columns after col 72). It results in lot of missing links. Make sure to clean this area before preprocessing, thanks to some sed, awk or Perl script (not provided yet).         
 1. When same program for 2 systems is present in same source file, both are analyzed, resulting in 2 distinct IDEAL Program objects.   
 1. Dataview source file requires preprocessing.   
 
@@ -329,6 +330,8 @@ Link refinement
 Support for Calls from CA Ideal programs to COBOL Program and Assembler (through end_application extension)    
 Change in Datacom ID range, back to prepackaged   
 
+## Version 1.2.4   
+Fixed issue in IDEAL UA Profile XML, introduced in version 1.2.3     
 
 
 ## Version 1.3.0 (future)
