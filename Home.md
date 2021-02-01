@@ -215,6 +215,10 @@ CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` i
 
 ![Ideal_Program_Main_Procedure](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_Program_To_Ideal_MainProcedure.png)
 
+![Ideal_to_cobol](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_to_Cobol.JPG)
+
+![Ideal_to_Asm](https://github.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/blob/main/Ideal_to_Asm.JPG)
+
 <a name="rules"></a>
 ## List of quality rules (not part of current extension. info for future version)
 
