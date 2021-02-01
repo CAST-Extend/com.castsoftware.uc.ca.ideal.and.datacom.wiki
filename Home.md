@@ -182,7 +182,7 @@ Custom objects will be created in Analysis Service as follow:
 | link type       | Caller type     | Callee type     | Detection pattern (as of v1.1.0)                                | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
 | callLink        | IDEAL Program   |  IDEAL Program  | USES-PROGRAM aProgram     (link removed since v1.2.1)           |
-| callLink        | IDEAL Program   |  Cobol/Assembler/PLI Programs  |            |
+| callLink        | IDEAL Program   |  Cobol/Assembler/PLI Programs  | Matching Ideal Programs(With Only PARAMETER-DATA with Cobol/ASM/PLI Programs          |
 | callGotoLink    | IDEAL Program   |  1st IDEAL Procedure| 1st Procedure defined in the Ideal Program                  |
 | callProgLink    | IDEAL Procedure |  IDEAL Program  | CALL aProgram                                                   |
 | accessExecLink  | IDEAL Procedure |  IDEAL Procedure| DO aProcedure                                                   |
