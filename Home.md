@@ -13,6 +13,7 @@ The extension is published under GNU LGPL v3 open source license
 - [Configuration instructions](#configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
+   - [Source Preprocessing](#preprocessing)
    - [Analysis processing](#analysis)
    - [Checks to be performed upon analysis](#checks)
 - [What results can you expect?](#expect)
@@ -101,7 +102,7 @@ Each program / panel / report should come into a separate source files* with the
 | CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
 | CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
 
-separate source files* : In case of PDS dump (all members in same file), then use the pre-processor in Tools folder. It will split the members in individual files.   
+separate source files* : In case of PDS dump (all members in same file), the pre-processor (in Tools folder) will split the members in individual files with the right file extension.   
 Database and Dataviews can be analyzer from a single file, respectively.   
 
 ### CA Ideal Program sample source file
@@ -119,7 +120,19 @@ Database and Dataviews can be analyzer from a single file, respectively.
 ### CA Datacom Dataview sample source file
 ![Sample CA Ideal Program](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Sample%20DBA.png)
 
-Preprocessing using the executable **CAST_IDEAL.exe** in folder **Tools** is required to get optimal results.  
+<a name="preprocessing "></a>
+## Preprocessing  
+Preprocessing with **CAST_IDEAL.exe** in folder **Tools** is required to get correct results.   
+Preprocessor **requires** the original sources files to be placed **at specific locations** : the folder structure delivered must be respected.
+Copy source files as follow:
+
+TABLE TOBE
+
+**Run** the preprocessor by launching executable **CAST_IDEAL.exe**.
+**Inspect** report log XXX.
+
+
+ 
   
 Create manually a **single Analysis Unit** for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
