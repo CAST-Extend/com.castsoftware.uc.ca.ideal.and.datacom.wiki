@@ -64,7 +64,7 @@ This extension is compatible with all recent versions of CA Ideal and CA Datacom
 Following versions have been encountered so far:   
 CA Ideal™ for CA Datacom® 15.1   , noted `STATUS PROD IDEAL 151` in source code.  
  
-For older Ideal version compatibility, known as ADR Ideal, you should revert to alternate extension, [CA Ideal](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.caideal&version=latest).    
+For compatibility with older Ideal version, known as `ADR Ideal and ADR Datacom`, you should opt for the alternate extension, [CA Ideal](https://extend.castsoftware.com/#/extension?id=com.castsoftware.uc.caideal&version=latest).    
 
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
@@ -75,8 +75,7 @@ CSS 2, 3 and 4 : TOBE.
 
 <a name="configuration"></a>
 # Configuration instructions
-Once registered, this extension is integrated to the normal process of a Universal analysis.  
-
+Once registered, this extension is integrated into a manual process of a Universal Analysis.  
 
 <a name="operation"></a>
 # Operation instructions
@@ -92,7 +91,7 @@ Databases with Non-SQL Accessible Tables: To transport definitions, use the Data
 
 
 The source code for CA Ideal and CA Datacom need to be delivered in ASCII or UTF-8 encoding.
-Each program / panel / report should come into a separate source files* with the following file extensions:
+Each program / panel / report should come into a separate source files* with the following file extensions (they will be set by the preprocessor):   
 
 | Source Type         | Required Extension|  Mandatory/Optional |  Comment                                                   |
 | ------------------- | ----------------- |  ------------------ | ---------------------------------------------------------- |
@@ -102,7 +101,7 @@ Each program / panel / report should come into a separate source files* with the
 | CA Datacom Database | *.DBA             |                     | See below sample screen-shot                               |
 | CA Datacom Dataview | *.DVW             |                     | See below sample screen-shot                               |
 
-separate source files* : In case of PDS dump (all members in same file), the pre-processor (in Tools folder) will split the members in individual files with the right file extension.   
+separate source files* : In case of PDS dump (all members in same file), the pre-processor (in Tools folder) will split the members in individual files,  with the right file extension.   
 Database and Dataviews can be analyzer from a single file, respectively.   
 
 ### CA Ideal Program sample source file
@@ -137,7 +136,7 @@ Copy source files as follow:
 
 
 **Run** the preprocessor by launching executable **CAST_IDEAL.exe**.
-**Inspect** report log XXX.
+**Inspect** report log `IDEAL_DATACOM.log`.   
 
 **Package** and Deliver for analysis the content of `folder ANALYSIS_FILES`.   (CAST MS)   
 Note: no test have been performed with Console yet.    Console 1.17+ can create dynamically AUs, but not sure about the 2 Universal Languages selection.    
@@ -150,11 +149,11 @@ CAST-MS screen-shot:
 ## Analysis processing
 
 Analysis will be conducted as follow:       
-* The UA engine will run on the selected source code, and save CA Ideal and CA Datacom objects in the Analysis Service.  
+* The Universal Ananalyzer engine will run on the selected source code, and save CA Ideal and CA Datacom objects in the Analysis Service.  
   * This task produces a log file, important to check.             
 
 <a name="checks"></a>
-## Checks to be performed upon analysis
+## Checks to be performed upon analysis    
 
 As for any analysis, the following checks must be performed in order to ensure correct results:       
 * Check the logs described above:
@@ -176,7 +175,7 @@ As for any analysis, the following checks must be performed in order to ensure c
 
 
 - Use **UA Assistant** tool, Preview feature to test interactively a few source files (preprocessed ones).
-- Adapt the LanguagePattern.xml's regexp if needed.
+- Adapt the LanguagePattern.xml's regexp if needed.   
 
 <a name="expect"></a>
 # What results can you expect?
@@ -219,7 +218,7 @@ Custom objects will be created in Analysis Service as follow:
 | useSelectLink   | DATACOM DataView |  DATACOM Table    | -BTG ELEMENT, aTable                                         |
 | useLink         | DATACOM DataView |  DATACOM Database | WIP, not yet implemented                                     |
 
-CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` in Tools folder)   
+CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` in Tools folder) to help the UA engine.       
 
 <a name="diagram"></a>
 ## CA Ideal and CA Datacom metamodels diagram
@@ -320,7 +319,6 @@ They are contributing to 8 different Technical Criteria as follow:
 
  
 
-
 <a name="knownIssues"></a>
 # Known issues
 None
@@ -330,6 +328,7 @@ None
 1. Preprocessor does not support trailing characters (for instance, sequence numbers in columns after col 72). It results in lot of missing links. Make sure to clean this area before preprocessing, thanks to some sed, awk or Perl script (not provided yet).         
 1. When same program for 2 systems is present in same source file, both are analyzed, resulting in 2 distinct IDEAL Program objects.   
 1. Dataview source file requires preprocessing.   
+1. Dataview preprocessing ignore some files.    
 
 <a name="rn"></a>
 # Release Notes
