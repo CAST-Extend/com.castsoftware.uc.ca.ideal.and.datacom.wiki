@@ -131,9 +131,9 @@ Copy source files as follow:
 | COBOL Program       | any               | COBOL              | split by member; file extension *.cob added                |
 | CA Datacom Database | any               | DB\DATABASES       | file extension *.dba added                                 |
 | CA Datacom Dataview | any               | DB\DATAVIEWS       | file extension *.dvw added; tag for END-DATAVIEW           |
-| CA Ideal Panel      | any               | PANELS             | file extension *.pnl added                                 |
-| CA Ideal Program    | any               | PROGRAMS           | split by member; file extension *.pgm added; tags for links |
-| CA Ideal Report     | any               | REPORTS            | file extension *.rpt added                                 |
+| CA Ideal Panel      | any               | PANELS             | split by member; file extension *.pnl added                                 |
+| CA Ideal Program    | any               | PROGRAMS           | split by member; file extension *.pgm added; name unification; tags for links |
+| CA Ideal Report     | any               | REPORTS            | split by member; file extension *.rpt added                                 |
 
 
 **Run** the preprocessor by launching executable **CAST_IDEAL.exe**.
