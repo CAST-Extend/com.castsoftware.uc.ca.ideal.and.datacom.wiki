@@ -126,14 +126,22 @@ Preprocessing with **CAST_IDEAL.exe** in folder **Tools** is required to get cor
 Preprocessor **requires** the original sources files to be placed **at specific locations** : the folder structure delivered must be respected.
 Copy source files as follow:
 
-TABLE TOBE
+| Source Type         | Required Extension| Input Folder       |  Action performed    |
+| ------------------- | ----------------- | ------------------ | ---------------------------------------------------------- |
+| COBOL Program       | any               | COBOL              | split by member; file extension *.cob added                |
+| CA Datacom Database | any               | DB\DATABASES       | file extension *.dba added                                 |
+| CA Datacom Dataview | any               | DB\DATAVIEWS       | file extension *.dvw added; tag for END-DATAVIEW           |
+| CA Ideal Panel      | any               | PANELS             | file extension *.pnl added                                 |
+| CA Ideal Program    | any               | PROGRAMS           | split by member; file extension *.pgm added; tags for links |
+| CA Ideal Report     | any               | REPORTS            | file extension *.rpt added                                 |
+
 
 **Run** the preprocessor by launching executable **CAST_IDEAL.exe**.
 **Inspect** report log XXX.
 
-
+**Package** and Deliver for analysis the content of `folder ANALYSIS_FILES`.   (CAST MS)   
+Note: no test have been performed with Console yet.    Console 1.17+ can create dynamically AUs, but not sure about the 2 Universal Languages selection.    
  
-  
 Create manually a **single Analysis Unit** for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
 ![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Create%20UA%20AU%20with%202%20languages.png)
