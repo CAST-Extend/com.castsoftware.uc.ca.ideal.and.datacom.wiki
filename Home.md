@@ -360,8 +360,8 @@ Fixed issue in IDEAL UA Profile XML, introduced in version 1.2.3
 
 ## Version 1.2.5
 Preprocessor documented and tested.   
-Allow called programs (CALL statement) to contain '.' in their name. This is require by used of preprocessor.   
-Enhanced Datacom metamodel to allow COBOL to Datacom Link extension to create links for DBNTRY calls.    
-
+Allow called programs (CALL statement) to contain '.' in their name. This is required by the use of the preprocessor.   
+Enhanced Datacom metamodel to allow `COBOL to Datacom Link` extension to create links for DBNTRY calls.    
+Enhanced end_application processing, for the links to COBOL, ASM and PL/1.    
 
 ## Version 1.3.0 (future)
