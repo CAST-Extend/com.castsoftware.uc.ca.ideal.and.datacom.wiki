@@ -358,5 +358,10 @@ Change in Datacom ID range, back to prepackaged
 ## Version 1.2.4   
 Fixed issue in IDEAL UA Profile XML, introduced in version 1.2.3     
 
+## Version 1.2.5
+Preprocessor documented and tested.   
+Allow called programs (CALL statement) to contain '.' in their name. This is require by used of preprocessor.   
+Enhanced Datacom metamodel to allow COBOL to Datacom Link extension to create links for DBNTRY calls.    
+
 
 ## Version 1.3.0 (future)
