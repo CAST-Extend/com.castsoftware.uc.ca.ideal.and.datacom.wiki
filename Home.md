@@ -363,5 +363,6 @@ Preprocessor documented and tested.
 Allow called programs (CALL statement) to contain '.' in their name. This is required by the use of the preprocessor.   
 Enhanced Datacom metamodel to allow `COBOL to Datacom Link` extension to create links for DBNTRY calls.    
 Enhanced end_application processing, for the links to COBOL, ASM and PL/1.    
+Fix in IDEALMetaModel.xml to prevent the Warning about callLink having no regexp in LanguagePattern XML file.   
 
 ## Version 1.3.0 (future)
