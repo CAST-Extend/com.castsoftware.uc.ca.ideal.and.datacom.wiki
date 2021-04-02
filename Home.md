@@ -368,4 +368,7 @@ Fix in IDEALMetaModel.xml to prevent the Warning about callLink having no regexp
 ## Version 1.2.6
 Bug fix in Datacom Table short name detection (usefull for the COBOL DBNTRY call resolution)  
 
+## Version 1.2.7
+Metamodel change : ideal_program is CallerLinkable and CalleeLinkable for matchLink   
+
 ## Version 1.3.0 (future)
