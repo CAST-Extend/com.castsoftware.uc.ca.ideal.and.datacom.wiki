@@ -69,9 +69,11 @@ For compatibility with older Ideal version, known as `ADR Ideal and ADR Datacom`
 <a name="supporteddbms"></a>
 # Supported DBMS servers (for Quality Rules)  
 
-For memory : 
-Oracle (SQL procedures in v0.5.0).   
-CSS 2, 3 and 4 : TOBE.   
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS3 | CSS4| PG On Linux|
+| -----------------------|:----:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
 
 <a name="configuration"></a>
 # Configuration instructions
