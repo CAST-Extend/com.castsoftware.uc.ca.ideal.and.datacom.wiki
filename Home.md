@@ -376,4 +376,5 @@ TBD
 ## Version 1.2.8
 Metamodel change : ideal_program is CallerLinkable and CalleeLinkable for matchLink   
 
-## Version 1.3.0 (future)
+## Version 1.1.1
+Fixed a bug
