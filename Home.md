@@ -245,8 +245,8 @@ CAST_XYZ* : these are the tags inserted by CAST preprocessor (`CAST_IDEAL.exe` i
 ## List of quality rules (not part of current extension. info for future version)
 
 New quality rules will be visible in CAST Dashboards.
-**none at this time. (As of v1.1.0)**   
-TODO: It requires porting the .sql script from PL/SQL to pl/pgSQL.    
+**none at this time. (As of v1.2.8)**   
+TODO: It requires porting the .sql script from PL/SQL to pl/pgSQL (WIP in folder WIP_InstallScripts)     
 
 | ID          | Quality Rule name or Distribution name                                                                  | 
 | ------------|:--------------------------------------------------------------------------------------------------------|
@@ -326,6 +326,7 @@ They are contributing to 8 different Technical Criteria as follow:
 None
 
 <a name="limitations"></a>
+# Limitations and potential enhancements
 1. Preprocessor is not wrapped in the launch.bat mechanism : a manual preprocessing must be performed   
 1. Preprocessor does not support trailing characters (for instance, sequence numbers in columns after col 72). It results in lot of missing links. Make sure to clean this area before preprocessing, thanks to some sed, awk or Perl script (not provided yet).         
 1. When same program for 2 systems is present in same source file, both are analyzed, resulting in 2 distinct IDEAL Program objects.   
