@@ -379,6 +379,3 @@ Metamodel change : ideal_program is CallerLinkable and CalleeLinkable for matchL
 
 ## Version 1.2.9
 Fixed a bug
-
-## Version 1.3.0
-extension is now linux compatible
