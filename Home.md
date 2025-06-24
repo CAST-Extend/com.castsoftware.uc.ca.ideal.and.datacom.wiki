@@ -123,26 +123,7 @@ Database and Dataviews can be analyzer from a single file, respectively.
 
 <a name="preprocessing "></a>
 ## Preprocessing  
-Preprocessing with **CAST_IDEAL.exe** in folder **Tools** is required to get correct results.   
-Preprocessor **requires** the original sources files to be placed **at specific locations** : the folder structure delivered must be respected.
-**Copy** source files in the **different Input Folders** as follow:
-
-| Source Type         | Required Extension| Input Folder   |  Action performed by preprocessor   |
-| ------------------- | ----------------- | -------------- | ---------------------------------------------------------- |
-| COBOL Program       | any | COBOL     | split by member; extension *.cob added                |
-| CA Datacom Database | any | DB        | split by DATABASE; extension *.dba added; key name unification; '@' '$' replaced by '_'; accent characters removal |
-| CA Datacom Dataview | any | DB        | split by DATAVIEW; extension *.dvw added; ending tag END-DATAVIEW; tag CAST_View_RW |
-| CA Ideal Panel      | any | PANELS    | split by member; extension *.pnl added                |
-| CA Ideal Program    | any | PROGRAMS  | split by member; extension *.pgm added; name unification; tags for links |
-| CA Ideal Report     | any | REPORTS   | split by member; extension *.rpt added                |
-
-
-**Run** the preprocessor by launching executable **CAST_IDEAL.exe**.
-**Inspect** report log `IDEAL_DATACOM.log`.   
-
-**Package** and Deliver for analysis the content of `folder ANALYSIS_FILES`.   (CAST MS)   
-Note: no test have been performed with Console yet.    Console 1.17+ can create dynamically AUs, but not sure about the 2 Universal Languages selection.    
- 
+None
 Create manually a **single Analysis Unit** for both **languages CA Ideal and CA Datacom** and select the **root** of source code in **Deploy folder**.  
 CAST-MS screen-shot:   
 ![CMS AU](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.ca.ideal.and.datacom/main/Create%20UA%20AU%20with%202%20languages.png)
